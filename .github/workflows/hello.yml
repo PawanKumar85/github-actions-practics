@@ -1,0 +1,26 @@
+# workflow
+# Should have Name 
+name: Hello
+
+# On Tells when the workflow should run
+on:
+  workflow_dispatch: 
+
+# Jobs 
+# Should Inside the Workflow
+# Job : What the Workflow should do, there can be one or more then one jobs, hence we write Jobs
+# Jobs is an object, So Needs indentations
+
+jobs:
+  # 1st Job (give indentations)
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello to Everyone
+        run: echo "Hello Everyone"
+
+# Steps
+# Should be Inside the Jobs
+
+# Actions
+# Should be Inside the Actions
